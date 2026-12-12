@@ -1,0 +1,15 @@
+# Compiled Java
+*.class
+bin/
+out/
+build/
+
+# Eclipse / IntelliJ
+.metadata/
+.settings/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
